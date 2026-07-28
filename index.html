@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hair Xpressions Salon | Contemporary Redesign</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://googleapis.com" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Main Navigation Interface -->
+    <header class="site-header">
+        
+            <span class="brand-main">HAIR XPRESSIONS</span>
+            <span class="brand-sub">S A L O N</span>
+        </div>
+        <nav class="main-navigation">
+            <ul>
+                <li><a href="#" class="nav-link active">Home</a></li>
+                <li><a href="#services" class="nav-link">Our Services</a></li>
+                <li><a href="#micropigmentation" class="nav-link">Micropigmentation</a></li>
+                <li><a href="#shop" class="nav-link">Expressions Shop</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </nav>
+        <div class="header-actions">
+            <a href="tel:7027330229" class="cta-telephone">702-733-0229</a>
+        </div>
+    </header>
+
+    <!-- Luxury Hero Entrance Section -->
+   <!-- Replace the existing HERO SHOWCASE section in index.html with this slider architecture -->
+<section class="hero-slider-container">
+    <div class="luxury-slider">
+        <!-- Slide 1: Welcome/Main Theme -->
+        <div class="slide active">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(17,17,17,0.7), rgba(17,17,17,0.4)), url('hero.jpg');"></div>
+            <div class="slide-content">
+                <span class="slide-badge">Welcome to Hair Xpressions Salon</span>
+                <h2>Elevating Your Personal Expression</h2>
+                <p>A refined contemporary salon experience offering pristine haircutting and custom coloring.</p>
+                <div class="slide-actions">
+                    <a href="#contact" class="slider-btn btn-filled">Book Appointment</a>
+                    <a href="#services" class="slider-btn btn-border">Our Menu</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Specialized Scalp Solutions -->
+        <div class="slide">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(17,17,17,0.7), rgba(17,17,17,0.4)), url('hero4.jpg');"></div>
+            <div class="slide-content">
+                <span class="slide-badge">Advanced Scalp Care</span>
+                <h2>Scalp Micropigmentation</h2>
+                <p>Highly specialized, non-invasive density treatments creating hyper-realistic follicle simulations.</p>
+                <div class="slide-actions">
+                    <a href="#contact" class="slider-btn btn-filled">Consultation</a>
+                    <a href="#services" class="slider-btn btn-border">Learn More</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Exclusive Male & Female Styling -->
+        <div class="slide">
+            <div class="slide-bg" style="background-image: linear-gradient(rgba(17,17,17,0.7), rgba(17,17,17,0.4)), url('hero5.jpg');"></div>
+            <div class="slide-content">
+                <span class="slide-badge">Contemporary Aesthetics</span>
+                <h2>Tailored for Men & Women</h2>
+                <p>Precision haircuts and premier styling services designed to match your individual features.</p>
+                <div class="slide-actions">
+                    <a href="#contact" class="slider-btn btn-filled">Reserve Spot</a>
+                    <a href="#services" class="slider-btn btn-border">Explore Style</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Arrows -->
+    <button class="slide-arrow prev-arrow" onclick="changeSlide(-1)">&#10094;</button>
+    <button class="slide-arrow next-arrow" onclick="changeSlide(1)">&#10095;</button>
+
+    <!-- Slider Dots Indication -->
+    <div class="slider-dots">
+        <span class="dot active" onclick="setSlide(0)"></span>
+        <span class="dot" onclick="setSlide(1)"></span>
+        <span class="dot" onclick="setSlide(2)"></span>
+    </div>
+</section>
+
+
+    <!-- Contemporary Services Layout (Addressing Client Core Brief) -->
+    <section id="services" class="services-grid-section">
+        <div class="section-title-wrapper">
+            <h2>Our Specialized Expertise</h2>
+            <p>Explore our clear, refined menu designed for quick booking and exceptional styling results.</p>
+        </div>
+        
+        <div class="services-matrix">
+            <!-- Service Card 1 -->
+            <div class="service-card">
+                <div class="card-image-box">
+                    <img src="hero1.jpg" alt="Professional Hair Sculpting">
+                </div>
+                <div class="card-details">
+                    <h3>Professional Cuts & Styling</h3>
+                    <p>Masterfully crafted cuts tailored for both men and women to accentuate individual features and hair textures.</p>
+                </div>
+            </div>
+
+            <!-- Service Card 2 -->
+            <div class="service-card">
+                <div class="card-image-box">
+                    <img src="hero2.jpg" alt="Advanced Scalp Treatment">
+                </div>
+                <div class="card-details">
+                    <h3>Scalp Micropigmentation</h3>
+                    <p>Highly specialized, non-invasive scalp density treatments creating hyper-realistic hair follicle simulations.</p>
+                </div>
+            </div>
+
+            <!-- Service Card 3 -->
+            <div class="service-card">
+                <div class="card-image-box">
+                    <img src="hero3.jpg" alt="Premium Hair Treatments">
+                </div>
+                <div class="card-details">
+                    <h3>Restorative Hair Treatments</h3>
+                    <p>Premium smoothing systems and deeply nourishing Olaplex therapies to restore essential strength and brilliant shine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Luxury Testimonials / Reviews Section -->
+    <section class="testimonials-section">
+        <div class="section-title-wrapper">
+            <h2>What Our Clients Say</h2>
+            <p>Real experiences from our contemporary salon visitors.</p>
+        </div>
+        <div class="testimonials-container">
+            <!-- Review 1 -->
+            <div class="testimonial-card">
+                <div class="rating-stars">★★★★★</div>
+                <p class="review-text">"The scalp micropigmentation treatment here completely changed my confidence. Super professional and highly detailed work!"</p>
+                <h4 class="client-name">- Marcus K.</h4>
+            </div>
+            <!-- Review 2 -->
+            <div class="testimonial-card">
+                <div class="rating-stars">★★★★★</div>
+                <p class="review-text">"Absolutely love my new color and cut! They truly understand contemporary styles and hair health. Will definitely be a regular."</p>
+                <h4 class="client-name">- Sarah T.</h4>
+            </div>
+        </div>
+    </section>
+
+    <!-- Professional Footer Architecture -->
+    <footer id="contact" class="site-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>HAIR XPRESSIONS</h3>
+                <p>Contemporary hair aesthetics and specialized scalp solutions in Las Vegas.</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Salon Hours</h4>
+                <p>Tuesday - Saturday: 9:00 AM - 6:00 PM</p>
+                <p>Sunday - Monday: Closed</p>
+            </div>
+            <div class="footer-contact">
+                <h4>Connect With Us</h4>
+                <p>Phone: <a href="tel:7027330229">702-733-0229</a></p>
+                <p>Address: Las Vegas, NV</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hair Xpressions Salon. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
+<!-- Append this professional script interface block to the absolute bottom of index.html, right before </html> -->
+<script>
+    let currentSlideIndex = 0;
+    const slides = document.querySelectorAll('.slide');
+    const dots = document.querySelectorAll('.dot');
+
+    function showSlide(index) {
+        if (index >= slides.length) currentSlideIndex = 0;
+        if (index < 0) currentSlideIndex = slides.length - 1;
+        
+        slides.forEach(slide => slide.classList.remove('active'));
+        dots.forEach(dot => dot.classList.remove('active'));
+        
+        slides[currentSlideIndex].classList.add('active');
+        dots[currentSlideIndex].classList.add('active');
+    }
+
+    function changeSlide(direction) {
+        currentSlideIndex += direction;
+        showSlide(currentSlideIndex);
+    }
+
+    function setSlide(index) {
+        currentSlideIndex = index;
+        showSlide(currentSlideIndex);
+    }
+
+    // Auto rotate banner features every 5 seconds seamlessly
+    setInterval(() => {
+        changeSlide(1);
+    }, 5000);
+</script>
+
